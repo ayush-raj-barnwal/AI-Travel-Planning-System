@@ -17,7 +17,7 @@ This project represents **Part 2** of the system, upgrading the core travel arch
 | **Memory / Checkpointing** | PostgreSQL with In-Memory fallback | PostgreSQL with In-Memory fallback |
 | **Interactive UI** | Streamlit Modern Dashboard | Streamlit Modern Dashboard with 5 Agents |
 
-* **Part 1 Repository:** [https://github.com/18riyamukherjee03/AI-Travel-Planning-System-using-LangGraph](https://github.com/18riyamukherjee03/AI-Travel-Planning-System-using-LangGraph)
+* **Part 1 Repository:** [https://github.com/ayush-raj-barnwal/AI-Travel-Planning-System-using-LangGraph](https://github.com/ayush-raj-barnwal/AI-Travel-Planning-System-using-LangGraph)
 
 ---
 
@@ -89,8 +89,8 @@ Get your free API keys:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/18riyamukherjee03/AI-Travel-Planning-App-using-LangGraph-and-MCP-main.git
-cd AI-Travel-Planning-App-using-LangGraph-and-MCP-main
+git clone https://github.com/ayush-raj-barnwal/AI-Travel-Planning-System.git
+cd AI-Travel-Planning-System
 ```
 
 ### 2. Create and Activate a Virtual Environment
@@ -168,4 +168,4 @@ python mcp_client.py
 ---
 
 ## 🛡️ License & Attribution
-Authored by **Riya Mukherjee**. Developed with LangGraph and Model Context Protocol.
+Authored by **Ayush Raj**. Developed with LangGraph and Model Context Protocol.
